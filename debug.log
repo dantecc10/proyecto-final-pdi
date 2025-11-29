@@ -1,0 +1,1506 @@
+23-11-25 17:52:45 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 17:52:45 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 17:52:45 - MenuItem2Click: matrices initialized Width=900 Height=507
+23-11-25 17:52:45 - copyImageToMatrix START: imageHeight=507 imageWidth=900 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 17:52:45 - copyImageToMatrix END
+23-11-25 17:52:45 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 17:52:45 - copyImageToMatrix START: imageHeight=507 imageWidth=900 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 17:52:45 - copyImageToMatrix END
+23-11-25 17:52:45 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 17:52:49 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+23-11-25 17:52:49 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+23-11-25 17:52:49 - MenuItem2Click: matrices initialized Width=900 Height=512
+23-11-25 17:52:49 - copyImageToMatrix START: imageHeight=512 imageWidth=900 B.Width=512 B.Height=512 PixelFormat=6
+23-11-25 17:52:49 - copyImageToMatrix END
+23-11-25 17:52:49 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 17:52:49 - copyImageToMatrix START: imageHeight=512 imageWidth=900 B.Width=512 B.Height=512 PixelFormat=6
+23-11-25 17:52:49 - copyImageToMatrix END
+23-11-25 17:52:49 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 17:52:56 - MenuItem6Click: calling mediumRangeGrayScale
+23-11-25 17:52:56 - mediumRangeGrayScale START: imageHeight=512 imageWidth=900 Length(matrix)=900
+23-11-25 17:52:56 - copyMatrixToImage START: imageHeight=512 imageWidth=900 B.Width=512 B.Height=512
+23-11-25 17:52:56 - copyMatrixToImage END
+23-11-25 17:52:56 - MenuItem6Click: mediumRangeGrayScale returned
+23-11-25 17:56:52 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 17:56:52 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 17:56:52 - MenuItem2Click: matrices initialized Width=900 Height=532
+23-11-25 17:56:52 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 17:56:52 - copyImageToMatrix END
+23-11-25 17:56:52 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 17:56:52 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 17:56:52 - copyImageToMatrix END
+23-11-25 17:56:52 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 17:57:32 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 17:57:32 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 17:57:32 - MenuItem2Click: matrices initialized Width=900 Height=532
+23-11-25 17:57:32 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 17:57:32 - copyImageToMatrix END
+23-11-25 17:57:32 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 17:57:32 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 17:57:32 - copyImageToMatrix END
+23-11-25 17:57:32 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 17:57:39 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+23-11-25 17:57:39 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+23-11-25 17:57:40 - MenuItem2Click: matrices initialized Width=900 Height=532
+23-11-25 17:57:40 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+23-11-25 17:57:40 - copyImageToMatrix END
+23-11-25 17:57:40 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 17:57:40 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+23-11-25 17:57:40 - copyImageToMatrix END
+23-11-25 17:57:40 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 17:57:42 - MenuItem6Click: calling mediumRangeGrayScale
+23-11-25 17:57:42 - mediumRangeGrayScale START: imageHeight=512 imageWidth=512 Length(matrix)=512
+23-11-25 17:57:42 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+23-11-25 17:57:42 - copyMatrixToImage END
+23-11-25 17:57:42 - MenuItem6Click: mediumRangeGrayScale returned
+23-11-25 17:58:04 - MenuItem6Click: calling mediumRangeGrayScale
+23-11-25 17:58:04 - mediumRangeGrayScale START: imageHeight=512 imageWidth=512 Length(matrix)=512
+23-11-25 17:58:04 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+23-11-25 17:58:04 - copyMatrixToImage END
+23-11-25 17:58:04 - MenuItem6Click: mediumRangeGrayScale returned
+23-11-25 17:58:09 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+23-11-25 17:58:09 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+23-11-25 17:58:09 - MenuItem2Click: matrices initialized Width=900 Height=532
+23-11-25 17:58:09 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+23-11-25 17:58:09 - copyImageToMatrix END
+23-11-25 17:58:09 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 17:58:09 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+23-11-25 17:58:09 - copyImageToMatrix END
+23-11-25 17:58:09 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 17:58:18 - MenuItem6Click: calling mediumRangeGrayScale
+23-11-25 17:58:18 - mediumRangeGrayScale START: imageHeight=341 imageWidth=512 Length(matrix)=512
+23-11-25 17:58:18 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+23-11-25 17:58:18 - copyMatrixToImage END
+23-11-25 17:58:18 - MenuItem6Click: mediumRangeGrayScale returned
+23-11-25 17:58:30 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+23-11-25 17:58:30 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+23-11-25 17:58:30 - MenuItem2Click: matrices initialized Width=900 Height=532
+23-11-25 17:58:30 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+23-11-25 17:58:30 - copyImageToMatrix END
+23-11-25 17:58:30 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 17:58:30 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+23-11-25 17:58:30 - copyImageToMatrix END
+23-11-25 17:58:30 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 17:58:40 - MenuItem6Click: calling mediumRangeGrayScale
+23-11-25 17:58:40 - mediumRangeGrayScale START: imageHeight=512 imageWidth=512 Length(matrix)=512
+23-11-25 17:58:40 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+23-11-25 17:58:40 - copyMatrixToImage END
+23-11-25 17:58:40 - MenuItem6Click: mediumRangeGrayScale returned
+23-11-25 18:09:29 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 18:09:29 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 18:09:29 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+23-11-25 18:09:29 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:09:29 - copyImageToMatrix END
+23-11-25 18:09:29 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:09:29 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:09:29 - copyImageToMatrix END
+23-11-25 18:09:29 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:09:31 - MenuItem4Click: generating histogram
+23-11-25 18:09:52 - MenuItem6Click: calling mediumRangeGrayScale
+23-11-25 18:09:52 - mediumRangeGrayScale START: imageHeight=507 imageWidth=380 Length(matrix)=380
+23-11-25 18:09:52 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+23-11-25 18:09:52 - copyMatrixToImage END
+23-11-25 18:09:52 - MenuItem6Click: mediumRangeGrayScale returned
+23-11-25 18:09:54 - MenuItem4Click: generating histogram
+23-11-25 18:10:00 - MenuItem8Click: restoring original image
+23-11-25 18:10:00 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+23-11-25 18:10:00 - copyMatrixToImage END
+23-11-25 18:10:00 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+23-11-25 18:12:08 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 18:12:08 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 18:12:08 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+23-11-25 18:12:08 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:12:08 - copyImageToMatrix END
+23-11-25 18:12:08 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:12:08 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:12:08 - copyImageToMatrix END
+23-11-25 18:12:08 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:12:11 - MenuItem4Click: generating histogram
+23-11-25 18:12:15 - MenuItem6Click: calling mediumRangeGrayScale
+23-11-25 18:12:15 - mediumRangeGrayScale START: imageHeight=507 imageWidth=380 Length(matrix)=380
+23-11-25 18:12:15 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+23-11-25 18:12:15 - copyMatrixToImage END
+23-11-25 18:12:15 - MenuItem6Click: mediumRangeGrayScale returned
+23-11-25 18:12:18 - MenuItem8Click: restoring original image
+23-11-25 18:12:18 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+23-11-25 18:12:18 - copyMatrixToImage END
+23-11-25 18:12:18 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+23-11-25 18:15:43 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 18:15:43 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 18:15:43 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+23-11-25 18:15:43 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:15:43 - copyImageToMatrix END
+23-11-25 18:15:43 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:15:43 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:15:43 - copyImageToMatrix END
+23-11-25 18:15:43 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:15:46 - MenuItem6Click: calling mediumRangeGrayScale
+23-11-25 18:15:46 - mediumRangeGrayScale START: imageHeight=507 imageWidth=380 Length(matrix)=380
+23-11-25 18:15:46 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+23-11-25 18:15:46 - copyMatrixToImage END
+23-11-25 18:15:46 - MenuItem6Click: mediumRangeGrayScale returned
+23-11-25 18:15:51 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+23-11-25 18:15:51 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+23-11-25 18:15:51 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+23-11-25 18:15:51 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+23-11-25 18:15:51 - copyImageToMatrix END
+23-11-25 18:15:51 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:15:51 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+23-11-25 18:15:51 - copyImageToMatrix END
+23-11-25 18:15:51 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:15:55 - MenuItem4Click: generating histogram
+23-11-25 18:19:59 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 18:19:59 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 18:19:59 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+23-11-25 18:19:59 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:19:59 - copyImageToMatrix END
+23-11-25 18:19:59 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:19:59 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:19:59 - copyImageToMatrix END
+23-11-25 18:19:59 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:20:01 - MenuItem4Click: generating histogram
+23-11-25 18:20:50 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 18:20:50 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 18:20:50 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+23-11-25 18:20:50 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:20:50 - copyImageToMatrix END
+23-11-25 18:20:50 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:20:50 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:20:50 - copyImageToMatrix END
+23-11-25 18:20:50 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:20:52 - MenuItem4Click: generating histogram
+23-11-25 18:23:32 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Fig0438(a)(bld_128by128).bmp
+23-11-25 18:23:32 - MenuItem2Click: BMAP loaded Width=128 Height=128 PixelFormat=6
+23-11-25 18:23:32 - MenuItem2Click: matrices initialized IMG_Width=128 IMG_Height=128
+23-11-25 18:23:32 - copyImageToMatrix START: imageHeight=128 imageWidth=128 B.Width=128 B.Height=128 PixelFormat=6
+23-11-25 18:23:32 - copyImageToMatrix END
+23-11-25 18:23:32 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:23:32 - copyImageToMatrix START: imageHeight=128 imageWidth=128 B.Width=128 B.Height=128 PixelFormat=6
+23-11-25 18:23:32 - copyImageToMatrix END
+23-11-25 18:23:32 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:23:35 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+23-11-25 18:23:35 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+23-11-25 18:23:35 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+23-11-25 18:23:35 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+23-11-25 18:23:35 - copyImageToMatrix END
+23-11-25 18:23:35 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:23:35 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+23-11-25 18:23:35 - copyImageToMatrix END
+23-11-25 18:23:35 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:23:37 - MenuItem4Click: generating histogram
+23-11-25 18:26:01 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 18:26:01 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 18:26:01 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+23-11-25 18:26:01 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:26:01 - copyImageToMatrix END
+23-11-25 18:26:01 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:26:01 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:26:01 - copyImageToMatrix END
+23-11-25 18:26:01 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:26:02 - MenuItem4Click: generating histogram
+23-11-25 18:26:16 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 18:26:16 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 18:26:16 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+23-11-25 18:26:16 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:26:16 - copyImageToMatrix END
+23-11-25 18:26:16 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:26:16 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:26:16 - copyImageToMatrix END
+23-11-25 18:26:16 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:26:17 - MenuItem4Click: generating histogram
+23-11-25 18:28:05 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+23-11-25 18:28:05 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+23-11-25 18:28:05 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+23-11-25 18:28:05 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:28:05 - copyImageToMatrix END
+23-11-25 18:28:05 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+23-11-25 18:28:05 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+23-11-25 18:28:05 - copyImageToMatrix END
+23-11-25 18:28:05 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+23-11-25 18:28:06 - MenuItem4Click: generating histogram
+24-11-25 01:15:17 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:15:17 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:15:17 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:15:17 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:15:17 - copyImageToMatrix END
+24-11-25 01:15:17 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:15:17 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:15:17 - copyImageToMatrix END
+24-11-25 01:15:17 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:15:21 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+24-11-25 01:15:21 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+24-11-25 01:15:21 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+24-11-25 01:15:21 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:15:21 - copyImageToMatrix END
+24-11-25 01:15:21 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:15:21 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:15:21 - copyImageToMatrix END
+24-11-25 01:15:21 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:15:23 - MenuItem4Click: generating histogram
+24-11-25 01:17:09 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+24-11-25 01:17:09 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+24-11-25 01:17:09 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+24-11-25 01:17:09 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 01:17:09 - copyImageToMatrix END
+24-11-25 01:17:09 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:17:09 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 01:17:09 - copyImageToMatrix END
+24-11-25 01:17:09 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:17:14 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+24-11-25 01:17:14 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+24-11-25 01:17:14 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+24-11-25 01:17:14 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:17:14 - copyImageToMatrix END
+24-11-25 01:17:14 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:17:14 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:17:14 - copyImageToMatrix END
+24-11-25 01:17:14 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:17:15 - MenuItem4Click: generating histogram
+24-11-25 01:18:59 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:18:59 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:18:59 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:18:59 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:18:59 - copyImageToMatrix END
+24-11-25 01:18:59 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:18:59 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:18:59 - copyImageToMatrix END
+24-11-25 01:18:59 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:19:02 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+24-11-25 01:19:02 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+24-11-25 01:19:02 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+24-11-25 01:19:02 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:19:02 - copyImageToMatrix END
+24-11-25 01:19:02 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:19:02 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:19:02 - copyImageToMatrix END
+24-11-25 01:19:02 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:19:04 - MenuItem4Click: generating histogram
+24-11-25 01:24:46 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:24:46 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:24:46 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:24:46 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:24:46 - copyImageToMatrix END
+24-11-25 01:24:46 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:24:46 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:24:46 - copyImageToMatrix END
+24-11-25 01:24:46 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:24:49 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+24-11-25 01:24:49 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+24-11-25 01:24:49 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+24-11-25 01:24:49 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:24:49 - copyImageToMatrix END
+24-11-25 01:24:49 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:24:49 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:24:49 - copyImageToMatrix END
+24-11-25 01:24:49 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:24:51 - MenuItem4Click: generating histogram
+24-11-25 01:27:42 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:27:42 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:27:42 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:27:42 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:27:42 - copyImageToMatrix END
+24-11-25 01:27:42 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:27:42 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:27:42 - copyImageToMatrix END
+24-11-25 01:27:42 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:27:44 - MenuItem4Click: generating histogram
+24-11-25 01:28:11 - MenuItem4Click: generating histogram
+24-11-25 01:28:15 - MenuItem6Click: calling mediumRangeGrayScale
+24-11-25 01:28:15 - mediumRangeGrayScale START: imageHeight=507 imageWidth=380 Length(matrix)=380
+24-11-25 01:28:15 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 01:28:15 - copyMatrixToImage END
+24-11-25 01:28:15 - MenuItem6Click: mediumRangeGrayScale returned
+24-11-25 01:28:16 - MenuItem4Click: generating histogram
+24-11-25 01:30:34 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:30:34 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:30:34 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:30:34 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:30:34 - copyImageToMatrix END
+24-11-25 01:30:34 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:30:34 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:30:34 - copyImageToMatrix END
+24-11-25 01:30:34 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:30:35 - MenuItem4Click: generating histogram
+24-11-25 01:31:28 - MenuItem4Click: generating histogram
+24-11-25 01:33:16 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:33:16 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:33:16 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:33:16 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:33:16 - copyImageToMatrix END
+24-11-25 01:33:16 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:33:16 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:33:16 - copyImageToMatrix END
+24-11-25 01:33:16 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:33:18 - MenuItem4Click: generating histogram
+24-11-25 01:34:32 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+24-11-25 01:34:32 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+24-11-25 01:34:32 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+24-11-25 01:34:32 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:34:32 - copyImageToMatrix END
+24-11-25 01:34:32 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:34:32 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:34:32 - copyImageToMatrix END
+24-11-25 01:34:32 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:34:39 - MenuItem4Click: generating histogram
+24-11-25 01:38:03 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:38:04 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:38:04 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:38:04 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:38:04 - copyImageToMatrix END
+24-11-25 01:38:04 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:38:04 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:38:04 - copyImageToMatrix END
+24-11-25 01:38:04 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:38:10 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+24-11-25 01:38:10 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+24-11-25 01:38:10 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+24-11-25 01:38:10 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:38:10 - copyImageToMatrix END
+24-11-25 01:38:10 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:38:10 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:38:10 - copyImageToMatrix END
+24-11-25 01:38:10 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:38:12 - MenuItem4Click: generating histogram
+24-11-25 01:40:10 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+24-11-25 01:40:10 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+24-11-25 01:40:10 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+24-11-25 01:40:10 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 01:40:10 - copyImageToMatrix END
+24-11-25 01:40:10 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:40:10 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 01:40:10 - copyImageToMatrix END
+24-11-25 01:40:10 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:40:11 - MenuItem4Click: generating histogram
+24-11-25 01:41:00 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+24-11-25 01:41:00 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+24-11-25 01:41:00 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+24-11-25 01:41:00 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 01:41:00 - copyImageToMatrix END
+24-11-25 01:41:00 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:41:00 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 01:41:00 - copyImageToMatrix END
+24-11-25 01:41:00 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:41:02 - MenuItem4Click: generating histogram
+24-11-25 01:46:44 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:46:44 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:46:44 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:46:44 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:46:44 - copyImageToMatrix END
+24-11-25 01:46:44 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:46:44 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:46:44 - copyImageToMatrix END
+24-11-25 01:46:44 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:46:47 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+24-11-25 01:46:47 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+24-11-25 01:46:47 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+24-11-25 01:46:47 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:46:47 - copyImageToMatrix END
+24-11-25 01:46:47 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:46:47 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:46:47 - copyImageToMatrix END
+24-11-25 01:46:47 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:46:49 - MenuItem4Click: generating histogram
+24-11-25 01:50:45 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:50:45 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:50:45 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:50:45 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:50:45 - copyImageToMatrix END
+24-11-25 01:50:45 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:50:45 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:50:45 - copyImageToMatrix END
+24-11-25 01:50:45 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:50:46 - MenuItem4Click: generating histogram
+24-11-25 01:52:50 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+24-11-25 01:52:50 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+24-11-25 01:52:50 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+24-11-25 01:52:50 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 01:52:50 - copyImageToMatrix END
+24-11-25 01:52:50 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:52:50 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 01:52:50 - copyImageToMatrix END
+24-11-25 01:52:50 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:52:51 - MenuItem4Click: generating histogram
+24-11-25 01:53:19 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:53:19 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:53:19 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:53:19 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:53:19 - copyImageToMatrix END
+24-11-25 01:53:19 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:53:19 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:53:19 - copyImageToMatrix END
+24-11-25 01:53:19 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:53:21 - MenuItem4Click: generating histogram
+24-11-25 01:53:39 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+24-11-25 01:53:39 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+24-11-25 01:53:39 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+24-11-25 01:53:39 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:53:39 - copyImageToMatrix END
+24-11-25 01:53:39 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:53:39 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+24-11-25 01:53:39 - copyImageToMatrix END
+24-11-25 01:53:39 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:53:40 - MenuItem4Click: generating histogram
+24-11-25 01:53:48 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:53:48 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:53:48 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:53:48 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:53:48 - copyImageToMatrix END
+24-11-25 01:53:48 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:53:48 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:53:48 - copyImageToMatrix END
+24-11-25 01:53:48 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:53:49 - MenuItem4Click: generating histogram
+24-11-25 01:53:56 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Fig0438(a)(bld_128by128).bmp
+24-11-25 01:53:56 - MenuItem2Click: BMAP loaded Width=128 Height=128 PixelFormat=6
+24-11-25 01:53:56 - MenuItem2Click: matrices initialized IMG_Width=128 IMG_Height=128
+24-11-25 01:53:56 - copyImageToMatrix START: imageHeight=128 imageWidth=128 B.Width=128 B.Height=128 PixelFormat=6
+24-11-25 01:53:56 - copyImageToMatrix END
+24-11-25 01:53:56 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:53:56 - copyImageToMatrix START: imageHeight=128 imageWidth=128 B.Width=128 B.Height=128 PixelFormat=6
+24-11-25 01:53:56 - copyImageToMatrix END
+24-11-25 01:53:56 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:53:58 - MenuItem4Click: generating histogram
+24-11-25 01:54:34 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:54:34 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:54:34 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:54:34 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:54:34 - copyImageToMatrix END
+24-11-25 01:54:34 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:54:34 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:54:34 - copyImageToMatrix END
+24-11-25 01:54:34 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:54:35 - MenuItem4Click: generating histogram
+24-11-25 01:57:18 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:57:18 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:57:18 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:57:18 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:57:18 - copyImageToMatrix END
+24-11-25 01:57:18 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:57:18 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:57:18 - copyImageToMatrix END
+24-11-25 01:57:18 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:57:20 - MenuItem4Click: generating histogram
+24-11-25 01:59:04 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:59:04 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:59:04 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:59:04 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:59:04 - copyImageToMatrix END
+24-11-25 01:59:04 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:59:04 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:59:04 - copyImageToMatrix END
+24-11-25 01:59:04 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:59:05 - MenuItem4Click: generating histogram
+24-11-25 01:59:29 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 01:59:29 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 01:59:29 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 01:59:29 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:59:29 - copyImageToMatrix END
+24-11-25 01:59:29 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 01:59:29 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 01:59:29 - copyImageToMatrix END
+24-11-25 01:59:29 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 01:59:30 - MenuItem4Click: generating histogram
+24-11-25 02:00:29 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 02:00:29 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 02:00:29 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 02:00:29 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 02:00:29 - copyImageToMatrix END
+24-11-25 02:00:29 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 02:00:29 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 02:00:29 - copyImageToMatrix END
+24-11-25 02:00:29 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 02:00:30 - MenuItem4Click: generating histogram
+24-11-25 03:39:17 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 03:39:17 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 03:39:17 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 03:39:17 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 03:39:17 - copyImageToMatrix END
+24-11-25 03:39:17 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 03:39:17 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 03:39:17 - copyImageToMatrix END
+24-11-25 03:39:17 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 03:39:20 - MenuItem4Click: generating histogram
+24-11-25 03:39:23 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:23 - copyMatrixToImage END
+24-11-25 03:39:24 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:24 - copyMatrixToImage END
+24-11-25 03:39:25 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:25 - copyMatrixToImage END
+24-11-25 03:39:25 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:25 - copyMatrixToImage END
+24-11-25 03:39:25 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:25 - copyMatrixToImage END
+24-11-25 03:39:26 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:26 - copyMatrixToImage END
+24-11-25 03:39:27 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:27 - copyMatrixToImage END
+24-11-25 03:39:28 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:28 - copyMatrixToImage END
+24-11-25 03:39:31 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:31 - copyMatrixToImage END
+24-11-25 03:39:33 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:33 - copyMatrixToImage END
+24-11-25 03:39:34 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:34 - copyMatrixToImage END
+24-11-25 03:39:34 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:34 - copyMatrixToImage END
+24-11-25 03:39:35 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:35 - copyMatrixToImage END
+24-11-25 03:39:36 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:36 - copyMatrixToImage END
+24-11-25 03:39:38 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:38 - copyMatrixToImage END
+24-11-25 03:39:39 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:39 - copyMatrixToImage END
+24-11-25 03:39:40 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:40 - copyMatrixToImage END
+24-11-25 03:39:43 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:43 - copyMatrixToImage END
+24-11-25 03:39:46 - MenuItem8Click: restoring original image
+24-11-25 03:39:46 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:46 - copyMatrixToImage END
+24-11-25 03:39:46 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+24-11-25 03:39:50 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:39:50 - copyMatrixToImage END
+24-11-25 03:40:50 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 03:40:50 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 03:40:50 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 03:40:50 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 03:40:50 - copyImageToMatrix END
+24-11-25 03:40:50 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 03:40:50 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 03:40:50 - copyImageToMatrix END
+24-11-25 03:40:50 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 03:40:52 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:52 - copyMatrixToImage END
+24-11-25 03:40:52 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:52 - copyMatrixToImage END
+24-11-25 03:40:53 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:53 - copyMatrixToImage END
+24-11-25 03:40:53 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:53 - copyMatrixToImage END
+24-11-25 03:40:54 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:54 - copyMatrixToImage END
+24-11-25 03:40:54 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:54 - copyMatrixToImage END
+24-11-25 03:40:55 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:55 - copyMatrixToImage END
+24-11-25 03:40:56 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:56 - copyMatrixToImage END
+24-11-25 03:40:56 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:56 - copyMatrixToImage END
+24-11-25 03:40:56 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:56 - copyMatrixToImage END
+24-11-25 03:40:57 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:57 - copyMatrixToImage END
+24-11-25 03:40:57 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:57 - copyMatrixToImage END
+24-11-25 03:40:58 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:58 - copyMatrixToImage END
+24-11-25 03:40:59 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:40:59 - copyMatrixToImage END
+24-11-25 03:41:01 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:01 - copyMatrixToImage END
+24-11-25 03:41:03 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:03 - copyMatrixToImage END
+24-11-25 03:41:04 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:04 - copyMatrixToImage END
+24-11-25 03:41:05 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:05 - copyMatrixToImage END
+24-11-25 03:41:06 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:06 - copyMatrixToImage END
+24-11-25 03:41:06 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:06 - copyMatrixToImage END
+24-11-25 03:41:06 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:06 - copyMatrixToImage END
+24-11-25 03:41:07 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:07 - copyMatrixToImage END
+24-11-25 03:41:11 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:11 - copyMatrixToImage END
+24-11-25 03:41:13 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:13 - copyMatrixToImage END
+24-11-25 03:41:14 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:14 - copyMatrixToImage END
+24-11-25 03:41:14 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:14 - copyMatrixToImage END
+24-11-25 03:41:15 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:15 - copyMatrixToImage END
+24-11-25 03:41:16 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:16 - copyMatrixToImage END
+24-11-25 03:41:18 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:18 - copyMatrixToImage END
+24-11-25 03:41:18 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:18 - copyMatrixToImage END
+24-11-25 03:41:20 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:20 - copyMatrixToImage END
+24-11-25 03:41:20 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:20 - copyMatrixToImage END
+24-11-25 03:41:21 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:21 - copyMatrixToImage END
+24-11-25 03:41:21 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:21 - copyMatrixToImage END
+24-11-25 03:41:22 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:22 - copyMatrixToImage END
+24-11-25 03:41:24 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:24 - copyMatrixToImage END
+24-11-25 03:41:25 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:25 - copyMatrixToImage END
+24-11-25 03:41:26 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:26 - copyMatrixToImage END
+24-11-25 03:41:29 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:29 - copyMatrixToImage END
+24-11-25 03:41:31 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:31 - copyMatrixToImage END
+24-11-25 03:41:33 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:33 - copyMatrixToImage END
+24-11-25 03:41:33 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:33 - copyMatrixToImage END
+24-11-25 03:41:35 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:35 - copyMatrixToImage END
+24-11-25 03:41:37 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:37 - copyMatrixToImage END
+24-11-25 03:41:38 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:38 - copyMatrixToImage END
+24-11-25 03:41:38 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:38 - copyMatrixToImage END
+24-11-25 03:41:39 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:39 - copyMatrixToImage END
+24-11-25 03:41:39 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:39 - copyMatrixToImage END
+24-11-25 03:41:40 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:40 - copyMatrixToImage END
+24-11-25 03:41:40 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:40 - copyMatrixToImage END
+24-11-25 03:41:45 - MenuItem4Click: generating histogram
+24-11-25 03:41:49 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:49 - copyMatrixToImage END
+24-11-25 03:41:50 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:50 - copyMatrixToImage END
+24-11-25 03:41:51 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:51 - copyMatrixToImage END
+24-11-25 03:41:52 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:52 - copyMatrixToImage END
+24-11-25 03:41:52 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:52 - copyMatrixToImage END
+24-11-25 03:41:53 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:53 - copyMatrixToImage END
+24-11-25 03:41:53 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:53 - copyMatrixToImage END
+24-11-25 03:41:54 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:54 - copyMatrixToImage END
+24-11-25 03:41:54 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:54 - copyMatrixToImage END
+24-11-25 03:41:54 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:41:54 - copyMatrixToImage END
+24-11-25 03:42:26 - MenuItem8Click: restoring original image
+24-11-25 03:42:26 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:26 - copyMatrixToImage END
+24-11-25 03:42:26 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+24-11-25 03:42:43 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:43 - copyMatrixToImage END
+24-11-25 03:42:49 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:49 - copyMatrixToImage END
+24-11-25 03:42:50 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:50 - copyMatrixToImage END
+24-11-25 03:42:50 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:50 - copyMatrixToImage END
+24-11-25 03:42:50 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:50 - copyMatrixToImage END
+24-11-25 03:42:51 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:51 - copyMatrixToImage END
+24-11-25 03:42:52 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:52 - copyMatrixToImage END
+24-11-25 03:42:52 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:52 - copyMatrixToImage END
+24-11-25 03:42:53 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:53 - copyMatrixToImage END
+24-11-25 03:42:53 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:53 - copyMatrixToImage END
+24-11-25 03:42:53 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:53 - copyMatrixToImage END
+24-11-25 03:42:55 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:55 - copyMatrixToImage END
+24-11-25 03:42:56 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:42:56 - copyMatrixToImage END
+24-11-25 03:43:03 - MenuItem4Click: generating histogram
+24-11-25 03:43:10 - MenuItem8Click: restoring original image
+24-11-25 03:43:10 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:43:10 - copyMatrixToImage END
+24-11-25 03:43:10 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+24-11-25 03:43:20 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:43:20 - copyMatrixToImage END
+24-11-25 03:43:23 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:43:23 - copyMatrixToImage END
+24-11-25 03:43:24 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:43:24 - copyMatrixToImage END
+24-11-25 03:43:30 - MenuItem4Click: generating histogram
+24-11-25 03:43:42 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:43:42 - copyMatrixToImage END
+24-11-25 03:43:44 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:43:44 - copyMatrixToImage END
+24-11-25 03:43:46 - MenuItem4Click: generating histogram
+24-11-25 03:43:55 - MenuItem8Click: restoring original image
+24-11-25 03:43:55 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 03:43:55 - copyMatrixToImage END
+24-11-25 03:43:55 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+24-11-25 03:44:04 - MenuItem4Click: generating histogram
+24-11-25 05:45:47 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 05:45:47 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 05:45:47 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 05:45:47 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 05:45:47 - copyImageToMatrix END
+24-11-25 05:45:47 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 05:45:47 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 05:45:47 - copyImageToMatrix END
+24-11-25 05:45:47 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 05:45:49 - MenuItem4Click: generating histogram
+24-11-25 07:20:18 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 07:20:18 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 07:20:18 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 07:20:18 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 07:20:18 - copyImageToMatrix END
+24-11-25 07:20:18 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 07:20:18 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 07:20:18 - copyImageToMatrix END
+24-11-25 07:20:18 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 07:20:20 - MenuItem4Click: generating histogram
+24-11-25 07:29:28 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+24-11-25 07:29:28 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+24-11-25 07:29:28 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+24-11-25 07:29:28 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 07:29:28 - copyImageToMatrix END
+24-11-25 07:29:28 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 07:29:28 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 07:29:28 - copyImageToMatrix END
+24-11-25 07:29:28 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 07:29:30 - MenuItem4Click: generating histogram
+24-11-25 07:29:34 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:34 - copyMatrixToImage END
+24-11-25 07:29:34 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:34 - copyMatrixToImage END
+24-11-25 07:29:40 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:40 - copyMatrixToImage END
+24-11-25 07:29:41 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:41 - copyMatrixToImage END
+24-11-25 07:29:42 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:42 - copyMatrixToImage END
+24-11-25 07:29:44 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:44 - copyMatrixToImage END
+24-11-25 07:29:45 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:45 - copyMatrixToImage END
+24-11-25 07:29:47 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:47 - copyMatrixToImage END
+24-11-25 07:29:48 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:48 - copyMatrixToImage END
+24-11-25 07:29:49 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:49 - copyMatrixToImage END
+24-11-25 07:29:50 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:50 - copyMatrixToImage END
+24-11-25 07:29:57 - MenuItem8Click: restoring original image
+24-11-25 07:29:57 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:29:57 - copyMatrixToImage END
+24-11-25 07:29:57 - MenuItem8Click: copyMatrixToImage done BMAP.Width=512 BMAP.Height=341
+24-11-25 07:30:02 - MenuItem4Click: generating histogram
+24-11-25 07:30:08 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:08 - copyMatrixToImage END
+24-11-25 07:30:10 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:10 - copyMatrixToImage END
+24-11-25 07:30:11 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:11 - copyMatrixToImage END
+24-11-25 07:30:12 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:12 - copyMatrixToImage END
+24-11-25 07:30:15 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:15 - copyMatrixToImage END
+24-11-25 07:30:17 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:17 - copyMatrixToImage END
+24-11-25 07:30:17 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:17 - copyMatrixToImage END
+24-11-25 07:30:19 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:19 - copyMatrixToImage END
+24-11-25 07:30:21 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:21 - copyMatrixToImage END
+24-11-25 07:30:22 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:22 - copyMatrixToImage END
+24-11-25 07:30:23 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:23 - copyMatrixToImage END
+24-11-25 07:30:46 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:46 - copyMatrixToImage END
+24-11-25 07:30:47 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:47 - copyMatrixToImage END
+24-11-25 07:30:49 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:49 - copyMatrixToImage END
+24-11-25 07:30:50 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:50 - copyMatrixToImage END
+24-11-25 07:30:51 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:51 - copyMatrixToImage END
+24-11-25 07:30:53 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:30:53 - copyMatrixToImage END
+24-11-25 07:31:35 - MenuItem8Click: restoring original image
+24-11-25 07:31:35 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:31:35 - copyMatrixToImage END
+24-11-25 07:31:35 - MenuItem8Click: copyMatrixToImage done BMAP.Width=512 BMAP.Height=341
+24-11-25 07:36:03 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:36:03 - copyMatrixToImage END
+24-11-25 07:36:04 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:36:04 - copyMatrixToImage END
+24-11-25 07:36:04 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:36:04 - copyMatrixToImage END
+24-11-25 07:36:04 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:36:04 - copyMatrixToImage END
+24-11-25 07:36:04 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 07:36:05 - copyMatrixToImage END
+24-11-25 07:53:12 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 07:53:12 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 07:53:12 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 07:53:12 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 07:53:12 - copyImageToMatrix END
+24-11-25 07:53:12 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 07:53:12 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 07:53:12 - copyImageToMatrix END
+24-11-25 07:53:12 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 07:53:13 - MenuItem4Click: generating histogram
+24-11-25 07:53:17 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:53:17 - copyMatrixToImage END
+24-11-25 07:53:18 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:53:18 - copyMatrixToImage END
+24-11-25 07:53:19 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:53:19 - copyMatrixToImage END
+24-11-25 07:53:22 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:53:22 - copyMatrixToImage END
+24-11-25 07:53:30 - MenuItem8Click: restoring original image
+24-11-25 07:53:30 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:53:30 - copyMatrixToImage END
+24-11-25 07:53:30 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+24-11-25 07:57:15 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 07:57:15 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 07:57:15 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 07:57:15 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 07:57:15 - copyImageToMatrix END
+24-11-25 07:57:15 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 07:57:15 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 07:57:15 - copyImageToMatrix END
+24-11-25 07:57:15 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 07:57:16 - MenuItem4Click: generating histogram
+24-11-25 07:57:19 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:19 - copyMatrixToImage END
+24-11-25 07:57:19 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:19 - copyMatrixToImage END
+24-11-25 07:57:21 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:21 - copyMatrixToImage END
+24-11-25 07:57:22 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:22 - copyMatrixToImage END
+24-11-25 07:57:23 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:23 - copyMatrixToImage END
+24-11-25 07:57:26 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:26 - copyMatrixToImage END
+24-11-25 07:57:28 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:28 - copyMatrixToImage END
+24-11-25 07:57:30 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:30 - copyMatrixToImage END
+24-11-25 07:57:34 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:34 - copyMatrixToImage END
+24-11-25 07:57:34 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:34 - copyMatrixToImage END
+24-11-25 07:57:37 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:37 - copyMatrixToImage END
+24-11-25 07:57:38 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:38 - copyMatrixToImage END
+24-11-25 07:57:39 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:39 - copyMatrixToImage END
+24-11-25 07:57:47 - MenuItem8Click: restoring original image
+24-11-25 07:57:47 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 07:57:47 - copyMatrixToImage END
+24-11-25 07:57:47 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+24-11-25 08:02:15 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 08:02:15 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 08:02:15 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 08:02:15 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 08:02:15 - copyImageToMatrix END
+24-11-25 08:02:15 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 08:02:15 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 08:02:15 - copyImageToMatrix END
+24-11-25 08:02:15 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 08:02:17 - MenuItem4Click: generating histogram
+24-11-25 08:02:21 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:02:21 - copyMatrixToImage END
+24-11-25 08:02:21 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:02:21 - copyMatrixToImage END
+24-11-25 08:02:33 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:02:33 - copyMatrixToImage END
+24-11-25 08:02:33 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:02:33 - copyMatrixToImage END
+24-11-25 08:02:34 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:02:34 - copyMatrixToImage END
+24-11-25 08:02:34 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:02:34 - copyMatrixToImage END
+24-11-25 08:02:35 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:02:35 - copyMatrixToImage END
+24-11-25 08:02:35 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:02:35 - copyMatrixToImage END
+24-11-25 08:02:35 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:02:35 - copyMatrixToImage END
+24-11-25 08:02:41 - MenuItem4Click: generating histogram
+24-11-25 08:19:14 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 08:19:14 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 08:19:14 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 08:19:14 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 08:19:14 - copyImageToMatrix END
+24-11-25 08:19:14 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 08:19:14 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 08:19:14 - copyImageToMatrix END
+24-11-25 08:19:14 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 08:19:16 - MenuItem4Click: generating histogram
+24-11-25 08:19:20 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:20 - copyMatrixToImage END
+24-11-25 08:19:20 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:20 - copyMatrixToImage END
+24-11-25 08:19:25 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:25 - copyMatrixToImage END
+24-11-25 08:19:26 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:26 - copyMatrixToImage END
+24-11-25 08:19:27 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:27 - copyMatrixToImage END
+24-11-25 08:19:29 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:29 - copyMatrixToImage END
+24-11-25 08:19:30 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:30 - copyMatrixToImage END
+24-11-25 08:19:34 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:34 - copyMatrixToImage END
+24-11-25 08:19:35 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:35 - copyMatrixToImage END
+24-11-25 08:19:39 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:39 - copyMatrixToImage END
+24-11-25 08:19:40 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:40 - copyMatrixToImage END
+24-11-25 08:19:58 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:58 - copyMatrixToImage END
+24-11-25 08:19:59 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:19:59 - copyMatrixToImage END
+24-11-25 08:20:02 - MenuItem8Click: restoring original image
+24-11-25 08:20:02 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:02 - copyMatrixToImage END
+24-11-25 08:20:02 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+24-11-25 08:20:07 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:07 - copyMatrixToImage END
+24-11-25 08:20:14 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:14 - copyMatrixToImage END
+24-11-25 08:20:15 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:15 - copyMatrixToImage END
+24-11-25 08:20:16 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:16 - copyMatrixToImage END
+24-11-25 08:20:16 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:16 - copyMatrixToImage END
+24-11-25 08:20:16 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:16 - copyMatrixToImage END
+24-11-25 08:20:17 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:17 - copyMatrixToImage END
+24-11-25 08:20:17 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:17 - copyMatrixToImage END
+24-11-25 08:20:17 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:17 - copyMatrixToImage END
+24-11-25 08:20:17 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:17 - copyMatrixToImage END
+24-11-25 08:20:19 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:20:19 - copyMatrixToImage END
+24-11-25 08:21:00 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 08:21:00 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 08:21:00 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 08:21:00 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 08:21:01 - copyImageToMatrix END
+24-11-25 08:21:01 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 08:21:01 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 08:21:01 - copyImageToMatrix END
+24-11-25 08:21:01 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 08:21:02 - MenuItem4Click: generating histogram
+24-11-25 08:21:21 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+24-11-25 08:21:21 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+24-11-25 08:21:21 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+24-11-25 08:21:21 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 08:21:21 - copyImageToMatrix END
+24-11-25 08:21:21 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 08:21:21 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 08:21:21 - copyImageToMatrix END
+24-11-25 08:21:21 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 08:21:23 - MenuItem4Click: generating histogram
+24-11-25 08:21:35 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:21:35 - copyMatrixToImage END
+24-11-25 08:21:35 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:21:35 - copyMatrixToImage END
+24-11-25 08:21:45 - MenuItem4Click: generating histogram
+24-11-25 08:23:07 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 08:23:07 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 08:23:07 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 08:23:07 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 08:23:07 - copyImageToMatrix END
+24-11-25 08:23:07 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 08:23:07 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 08:23:07 - copyImageToMatrix END
+24-11-25 08:23:07 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 08:23:08 - MenuItem4Click: generating histogram
+24-11-25 08:24:35 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+24-11-25 08:24:35 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+24-11-25 08:24:35 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+24-11-25 08:24:35 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 08:24:35 - copyImageToMatrix END
+24-11-25 08:24:35 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 08:24:35 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 08:24:35 - copyImageToMatrix END
+24-11-25 08:24:35 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 08:24:37 - MenuItem4Click: generating histogram
+24-11-25 08:24:44 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:44 - copyMatrixToImage END
+24-11-25 08:24:44 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:44 - copyMatrixToImage END
+24-11-25 08:24:46 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:46 - copyMatrixToImage END
+24-11-25 08:24:47 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:47 - copyMatrixToImage END
+24-11-25 08:24:48 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:48 - copyMatrixToImage END
+24-11-25 08:24:49 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:49 - copyMatrixToImage END
+24-11-25 08:24:50 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:50 - copyMatrixToImage END
+24-11-25 08:24:51 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:51 - copyMatrixToImage END
+24-11-25 08:24:52 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:52 - copyMatrixToImage END
+24-11-25 08:24:54 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:54 - copyMatrixToImage END
+24-11-25 08:24:56 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:56 - copyMatrixToImage END
+24-11-25 08:24:56 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:56 - copyMatrixToImage END
+24-11-25 08:24:57 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:57 - copyMatrixToImage END
+24-11-25 08:24:57 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:57 - copyMatrixToImage END
+24-11-25 08:24:58 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:58 - copyMatrixToImage END
+24-11-25 08:24:58 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:58 - copyMatrixToImage END
+24-11-25 08:24:59 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:59 - copyMatrixToImage END
+24-11-25 08:24:59 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:24:59 - copyMatrixToImage END
+24-11-25 08:25:00 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:25:00 - copyMatrixToImage END
+24-11-25 08:25:01 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:25:01 - copyMatrixToImage END
+24-11-25 08:25:09 - MenuItem8Click: restoring original image
+24-11-25 08:25:09 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:25:09 - copyMatrixToImage END
+24-11-25 08:25:09 - MenuItem8Click: copyMatrixToImage done BMAP.Width=512 BMAP.Height=341
+24-11-25 08:25:27 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:25:27 - copyMatrixToImage END
+24-11-25 08:25:28 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:25:28 - copyMatrixToImage END
+24-11-25 08:25:28 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:25:28 - copyMatrixToImage END
+24-11-25 08:25:28 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:25:28 - copyMatrixToImage END
+24-11-25 08:25:29 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:25:29 - copyMatrixToImage END
+24-11-25 08:25:35 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 08:25:35 - copyMatrixToImage END
+24-11-25 08:53:25 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 08:53:25 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 08:53:25 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 08:53:25 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 08:53:25 - copyImageToMatrix END
+24-11-25 08:53:25 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 08:53:25 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 08:53:25 - copyImageToMatrix END
+24-11-25 08:53:25 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 08:53:28 - MenuItem4Click: generating histogram
+24-11-25 08:53:35 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:53:35 - copyMatrixToImage END
+24-11-25 08:53:36 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:53:36 - copyMatrixToImage END
+24-11-25 08:53:37 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:53:37 - copyMatrixToImage END
+24-11-25 08:53:50 - MenuItem8Click: restoring original image
+24-11-25 08:53:50 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:53:50 - copyMatrixToImage END
+24-11-25 08:53:50 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+24-11-25 08:53:56 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:53:56 - copyMatrixToImage END
+24-11-25 08:53:57 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:53:57 - copyMatrixToImage END
+24-11-25 08:53:58 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:53:58 - copyMatrixToImage END
+24-11-25 08:54:01 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:02 - copyMatrixToImage END
+24-11-25 08:54:03 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:03 - copyMatrixToImage END
+24-11-25 08:54:05 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:05 - copyMatrixToImage END
+24-11-25 08:54:06 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:06 - copyMatrixToImage END
+24-11-25 08:54:07 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:07 - copyMatrixToImage END
+24-11-25 08:54:08 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:08 - copyMatrixToImage END
+24-11-25 08:54:13 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:13 - copyMatrixToImage END
+24-11-25 08:54:14 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:14 - copyMatrixToImage END
+24-11-25 08:54:14 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:14 - copyMatrixToImage END
+24-11-25 08:54:15 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:15 - copyMatrixToImage END
+24-11-25 08:54:17 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:17 - copyMatrixToImage END
+24-11-25 08:54:18 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:18 - copyMatrixToImage END
+24-11-25 08:54:19 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:19 - copyMatrixToImage END
+24-11-25 08:54:20 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:20 - copyMatrixToImage END
+24-11-25 08:54:21 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:21 - copyMatrixToImage END
+24-11-25 08:54:22 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:22 - copyMatrixToImage END
+24-11-25 08:54:22 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:22 - copyMatrixToImage END
+24-11-25 08:54:23 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:23 - copyMatrixToImage END
+24-11-25 08:54:23 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:23 - copyMatrixToImage END
+24-11-25 08:54:24 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:24 - copyMatrixToImage END
+24-11-25 08:54:24 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:24 - copyMatrixToImage END
+24-11-25 08:54:27 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:27 - copyMatrixToImage END
+24-11-25 08:54:28 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:28 - copyMatrixToImage END
+24-11-25 08:54:29 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:29 - copyMatrixToImage END
+24-11-25 08:54:31 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:31 - copyMatrixToImage END
+24-11-25 08:54:31 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:31 - copyMatrixToImage END
+24-11-25 08:54:33 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:33 - copyMatrixToImage END
+24-11-25 08:54:34 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:34 - copyMatrixToImage END
+24-11-25 08:54:34 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:34 - copyMatrixToImage END
+24-11-25 08:54:35 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:35 - copyMatrixToImage END
+24-11-25 08:54:35 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:35 - copyMatrixToImage END
+24-11-25 08:54:35 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:35 - copyMatrixToImage END
+24-11-25 08:54:36 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:36 - copyMatrixToImage END
+24-11-25 08:54:36 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:36 - copyMatrixToImage END
+24-11-25 08:54:40 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 08:54:40 - copyMatrixToImage END
+24-11-25 09:37:20 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+24-11-25 09:37:20 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+24-11-25 09:37:20 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+24-11-25 09:37:20 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 09:37:20 - copyImageToMatrix END
+24-11-25 09:37:20 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 09:37:20 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 09:37:20 - copyImageToMatrix END
+24-11-25 09:37:20 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 09:37:21 - MenuItem4Click: generating histogram
+24-11-25 09:37:31 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 09:37:31 - copyMatrixToImage END
+24-11-25 09:37:33 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 09:37:33 - copyMatrixToImage END
+24-11-25 09:37:34 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 09:37:34 - copyMatrixToImage END
+24-11-25 09:37:35 - copyMatrixToImage START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341
+24-11-25 09:37:35 - copyMatrixToImage END
+24-11-25 09:43:28 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 09:43:28 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 09:43:28 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 09:43:28 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 09:43:28 - copyImageToMatrix END
+24-11-25 09:43:28 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 09:43:28 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 09:43:28 - copyImageToMatrix END
+24-11-25 09:43:28 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 09:43:56 - MenuItem4Click: generating histogram
+24-11-25 09:43:59 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:43:59 - copyMatrixToImage END
+24-11-25 09:44:00 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:00 - copyMatrixToImage END
+24-11-25 09:44:12 - MenuItem8Click: restoring original image
+24-11-25 09:44:12 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:12 - copyMatrixToImage END
+24-11-25 09:44:12 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+24-11-25 09:44:17 - MenuItem6Click: calling mediumRangeGrayScale
+24-11-25 09:44:17 - mediumRangeGrayScale START: imageHeight=507 imageWidth=380 Length(matrix)=380
+24-11-25 09:44:17 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:17 - copyMatrixToImage END
+24-11-25 09:44:17 - MenuItem6Click: mediumRangeGrayScale returned
+24-11-25 09:44:22 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:22 - copyMatrixToImage END
+24-11-25 09:44:33 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:33 - copyMatrixToImage END
+24-11-25 09:44:33 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:33 - copyMatrixToImage END
+24-11-25 09:44:34 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:34 - copyMatrixToImage END
+24-11-25 09:44:36 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:36 - copyMatrixToImage END
+24-11-25 09:44:37 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:37 - copyMatrixToImage END
+24-11-25 09:44:38 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:38 - copyMatrixToImage END
+24-11-25 09:44:38 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:38 - copyMatrixToImage END
+24-11-25 09:44:38 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:38 - copyMatrixToImage END
+24-11-25 09:44:39 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:39 - copyMatrixToImage END
+24-11-25 09:44:40 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:41 - copyMatrixToImage END
+24-11-25 09:44:41 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:41 - copyMatrixToImage END
+24-11-25 09:44:41 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:41 - copyMatrixToImage END
+24-11-25 09:44:42 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:42 - copyMatrixToImage END
+24-11-25 09:44:43 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:44:43 - copyMatrixToImage END
+24-11-25 09:45:03 - MenuItem8Click: restoring original image
+24-11-25 09:45:03 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 09:45:03 - copyMatrixToImage END
+24-11-25 09:45:03 - MenuItem8Click: copyMatrixToImage done BMAP.Width=380 BMAP.Height=507
+24-11-25 09:50:59 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+24-11-25 09:50:59 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+24-11-25 09:50:59 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+24-11-25 09:50:59 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 09:50:59 - copyImageToMatrix END
+24-11-25 09:50:59 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 09:50:59 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 09:50:59 - copyImageToMatrix END
+24-11-25 09:50:59 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 09:59:46 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 09:59:46 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 09:59:46 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 09:59:46 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 09:59:46 - copyImageToMatrix END
+24-11-25 09:59:46 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 09:59:46 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 09:59:47 - copyImageToMatrix END
+24-11-25 09:59:47 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 10:04:15 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/Sudario.bmp
+24-11-25 10:04:15 - MenuItem2Click: BMAP loaded Width=512 Height=341 PixelFormat=6
+24-11-25 10:04:15 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=341
+24-11-25 10:04:15 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 10:04:15 - copyImageToMatrix END
+24-11-25 10:04:15 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 10:04:15 - copyImageToMatrix START: imageHeight=341 imageWidth=512 B.Width=512 B.Height=341 PixelFormat=6
+24-11-25 10:04:15 - copyImageToMatrix END
+24-11-25 10:04:15 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 10:04:18 - MenuItem4Click: generating histogram
+24-11-25 10:08:20 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 10:08:20 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 10:08:20 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 10:08:20 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 10:08:20 - copyImageToMatrix END
+24-11-25 10:08:20 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 10:08:20 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 10:08:20 - copyImageToMatrix END
+24-11-25 10:08:20 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 10:08:32 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=1 TrackBar3=10 Edit2=
+24-11-25 10:08:32 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 10:08:32 - copyMatrixToImage END
+24-11-25 10:08:32 - PreviewContrast END
+24-11-25 10:08:40 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=0 TrackBar3=172 Edit2=
+24-11-25 10:08:40 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 10:08:40 - copyMatrixToImage END
+24-11-25 10:08:40 - PreviewContrast END
+24-11-25 10:08:42 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=2 TrackBar3=172 Edit2=
+24-11-25 10:08:42 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 10:08:42 - copyMatrixToImage END
+24-11-25 10:08:42 - PreviewContrast END
+24-11-25 10:09:36 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 10:09:37 - copyMatrixToImage END
+24-11-25 10:09:37 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 10:09:37 - copyMatrixToImage END
+24-11-25 10:09:38 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 10:09:38 - copyMatrixToImage END
+24-11-25 10:09:39 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 10:09:39 - copyMatrixToImage END
+24-11-25 10:09:41 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 10:09:41 - copyMatrixToImage END
+24-11-25 10:09:43 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+24-11-25 10:09:43 - copyMatrixToImage END
+24-11-25 10:11:18 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+24-11-25 10:11:18 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+24-11-25 10:11:18 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+24-11-25 10:11:18 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 10:11:18 - copyImageToMatrix END
+24-11-25 10:11:18 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+24-11-25 10:11:18 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+24-11-25 10:11:18 - copyImageToMatrix END
+24-11-25 10:11:18 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+24-11-25 10:11:23 - MenuItem4Click: generating histogram
+26-11-25 16:30:15 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/hojas.bmp
+26-11-25 16:30:15 - MenuItem2Click: BMAP loaded Width=380 Height=507 PixelFormat=6
+26-11-25 16:30:15 - MenuItem2Click: matrices initialized IMG_Width=380 IMG_Height=507
+26-11-25 16:30:15 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+26-11-25 16:30:15 - copyImageToMatrix END
+26-11-25 16:30:15 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+26-11-25 16:30:15 - copyImageToMatrix START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507 PixelFormat=6
+26-11-25 16:30:15 - copyImageToMatrix END
+26-11-25 16:30:15 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+26-11-25 16:30:52 - MenuItem4Click: generating histogram
+26-11-25 16:31:13 - MenuItem6Click: calling mediumRangeGrayScale
+26-11-25 16:31:13 - mediumRangeGrayScale START: imageHeight=507 imageWidth=380 Length(matrix)=380
+26-11-25 16:31:13 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+26-11-25 16:31:13 - copyMatrixToImage END
+26-11-25 16:31:13 - MenuItem6Click: mediumRangeGrayScale returned
+26-11-25 16:31:20 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:20 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+26-11-25 16:31:20 - copyMatrixToImage END
+26-11-25 16:31:20 - PreviewContrast END
+26-11-25 16:31:20 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:20 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+26-11-25 16:31:20 - copyMatrixToImage END
+26-11-25 16:31:20 - PreviewContrast END
+26-11-25 16:31:25 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:25 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+26-11-25 16:31:25 - copyMatrixToImage END
+26-11-25 16:31:25 - PreviewContrast END
+26-11-25 16:31:27 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:27 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+26-11-25 16:31:27 - copyMatrixToImage END
+26-11-25 16:31:27 - PreviewContrast END
+26-11-25 16:31:29 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:29 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+26-11-25 16:31:29 - copyMatrixToImage END
+26-11-25 16:31:29 - PreviewContrast END
+26-11-25 16:31:30 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:31 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+26-11-25 16:31:31 - copyMatrixToImage END
+26-11-25 16:31:31 - PreviewContrast END
+26-11-25 16:31:32 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:32 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+26-11-25 16:31:32 - copyMatrixToImage END
+26-11-25 16:31:32 - PreviewContrast END
+26-11-25 16:31:32 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:32 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+26-11-25 16:31:32 - copyMatrixToImage END
+26-11-25 16:31:32 - PreviewContrast END
+26-11-25 16:31:33 - PreviewContrast START: IMG_WIDTH=380 IMG_HEIGHT=507 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:33 - copyMatrixToImage START: imageHeight=507 imageWidth=380 B.Width=380 B.Height=507
+26-11-25 16:31:33 - copyMatrixToImage END
+26-11-25 16:31:33 - PreviewContrast END
+26-11-25 16:31:37 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+26-11-25 16:31:37 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+26-11-25 16:31:37 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+26-11-25 16:31:37 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+26-11-25 16:31:37 - copyImageToMatrix END
+26-11-25 16:31:37 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+26-11-25 16:31:37 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+26-11-25 16:31:37 - copyImageToMatrix END
+26-11-25 16:31:37 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+26-11-25 16:31:52 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:52 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:31:52 - copyMatrixToImage END
+26-11-25 16:31:52 - PreviewContrast END
+26-11-25 16:31:55 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:56 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:31:56 - copyMatrixToImage END
+26-11-25 16:31:56 - PreviewContrast END
+26-11-25 16:31:57 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:57 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:31:57 - copyMatrixToImage END
+26-11-25 16:31:57 - PreviewContrast END
+26-11-25 16:31:57 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:57 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:31:57 - copyMatrixToImage END
+26-11-25 16:31:57 - PreviewContrast END
+26-11-25 16:31:58 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:31:58 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:31:58 - copyMatrixToImage END
+26-11-25 16:31:58 - PreviewContrast END
+26-11-25 16:32:00 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:00 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:00 - copyMatrixToImage END
+26-11-25 16:32:00 - PreviewContrast END
+26-11-25 16:32:02 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:02 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:02 - copyMatrixToImage END
+26-11-25 16:32:02 - PreviewContrast END
+26-11-25 16:32:02 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:03 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:03 - copyMatrixToImage END
+26-11-25 16:32:03 - PreviewContrast END
+26-11-25 16:32:04 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:04 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:04 - copyMatrixToImage END
+26-11-25 16:32:04 - PreviewContrast END
+26-11-25 16:32:08 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:08 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:08 - copyMatrixToImage END
+26-11-25 16:32:08 - PreviewContrast END
+26-11-25 16:32:10 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:10 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:10 - copyMatrixToImage END
+26-11-25 16:32:10 - PreviewContrast END
+26-11-25 16:32:10 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:10 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:10 - copyMatrixToImage END
+26-11-25 16:32:10 - PreviewContrast END
+26-11-25 16:32:11 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:11 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:11 - copyMatrixToImage END
+26-11-25 16:32:11 - PreviewContrast END
+26-11-25 16:32:12 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:12 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:12 - copyMatrixToImage END
+26-11-25 16:32:12 - PreviewContrast END
+26-11-25 16:32:13 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:13 - copyMatrixToImage END
+26-11-25 16:32:18 - MenuItem8Click: restoring original image
+26-11-25 16:32:18 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:18 - copyMatrixToImage END
+26-11-25 16:32:18 - MenuItem8Click: copyMatrixToImage done BMAP.Width=512 BMAP.Height=512
+26-11-25 16:32:27 - MenuItem6Click: calling mediumRangeGrayScale
+26-11-25 16:32:27 - mediumRangeGrayScale START: imageHeight=512 imageWidth=512 Length(matrix)=512
+26-11-25 16:32:27 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:27 - copyMatrixToImage END
+26-11-25 16:32:27 - MenuItem6Click: mediumRangeGrayScale returned
+26-11-25 16:32:41 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:41 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:41 - copyMatrixToImage END
+26-11-25 16:32:41 - PreviewContrast END
+26-11-25 16:32:42 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:42 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:42 - copyMatrixToImage END
+26-11-25 16:32:42 - PreviewContrast END
+26-11-25 16:32:44 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:44 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:44 - copyMatrixToImage END
+26-11-25 16:32:44 - PreviewContrast END
+26-11-25 16:32:45 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:45 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:45 - copyMatrixToImage END
+26-11-25 16:32:45 - PreviewContrast END
+26-11-25 16:32:46 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:46 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:46 - copyMatrixToImage END
+26-11-25 16:32:46 - PreviewContrast END
+26-11-25 16:32:47 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+26-11-25 16:32:47 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:32:47 - copyMatrixToImage END
+26-11-25 16:32:47 - PreviewContrast END
+26-11-25 16:33:47 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=1 TrackBar3=94 Edit2=
+26-11-25 16:33:47 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:33:47 - copyMatrixToImage END
+26-11-25 16:33:47 - PreviewContrast END
+26-11-25 16:33:49 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=2 TrackBar3=94 Edit2=
+26-11-25 16:33:49 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+26-11-25 16:33:49 - copyMatrixToImage END
+26-11-25 16:33:49 - PreviewContrast END
