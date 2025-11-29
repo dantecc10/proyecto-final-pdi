@@ -1547,3 +1547,123 @@
 29-11-25 17:36:21 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
 29-11-25 17:36:21 - copyMatrixToImage END
 29-11-25 17:36:21 - PreviewContrast END
+29-11-25 17:37:01 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+29-11-25 17:37:01 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:01 - copyMatrixToImage END
+29-11-25 17:37:01 - PreviewContrast END
+29-11-25 17:37:04 - MenuItem8Click: restoring original image
+29-11-25 17:37:04 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:04 - copyMatrixToImage END
+29-11-25 17:37:04 - MenuItem8Click: copyMatrixToImage done BMAP.Width=512 BMAP.Height=512
+29-11-25 17:37:13 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:13 - copyMatrixToImage END
+29-11-25 17:37:14 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:14 - copyMatrixToImage END
+29-11-25 17:37:15 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:15 - copyMatrixToImage END
+29-11-25 17:37:16 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:16 - copyMatrixToImage END
+29-11-25 17:37:17 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:17 - copyMatrixToImage END
+29-11-25 17:37:17 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:17 - copyMatrixToImage END
+29-11-25 17:37:20 - MenuItem4Click: generating histogram
+29-11-25 17:37:31 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:31 - copyMatrixToImage END
+29-11-25 17:37:31 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:31 - copyMatrixToImage END
+29-11-25 17:37:33 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:33 - copyMatrixToImage END
+29-11-25 17:37:34 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:34 - copyMatrixToImage END
+29-11-25 17:37:34 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:34 - copyMatrixToImage END
+29-11-25 17:37:35 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:35 - copyMatrixToImage END
+29-11-25 17:37:35 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:35 - copyMatrixToImage END
+29-11-25 17:37:36 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:36 - copyMatrixToImage END
+29-11-25 17:37:37 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:37 - copyMatrixToImage END
+29-11-25 17:37:38 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:38 - copyMatrixToImage END
+29-11-25 17:37:38 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:38 - copyMatrixToImage END
+29-11-25 17:37:39 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:39 - copyMatrixToImage END
+29-11-25 17:37:40 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:40 - copyMatrixToImage END
+29-11-25 17:37:43 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:43 - copyMatrixToImage END
+29-11-25 17:37:55 - MenuItem8Click: restoring original image
+29-11-25 17:37:55 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:55 - copyMatrixToImage END
+29-11-25 17:37:55 - MenuItem8Click: copyMatrixToImage done BMAP.Width=512 BMAP.Height=512
+29-11-25 17:37:58 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:37:58 - copyMatrixToImage END
+29-11-25 17:38:01 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:38:01 - copyMatrixToImage END
+29-11-25 17:41:55 - MenuItem2Click: loading image: /home/darkseid/Descargas/wallpaperflare.com_wallpaper.bmp
+29-11-25 17:41:55 - MenuItem2Click: BMAP loaded Width=1920 Height=1200 PixelFormat=6
+29-11-25 17:41:55 - MenuItem2Click: matrices initialized IMG_Width=1920 IMG_Height=1200
+29-11-25 17:41:55 - copyImageToMatrix START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200 PixelFormat=6
+29-11-25 17:41:55 - copyImageToMatrix END
+29-11-25 17:41:55 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+29-11-25 17:41:55 - copyImageToMatrix START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200 PixelFormat=6
+29-11-25 17:41:55 - copyImageToMatrix END
+29-11-25 17:41:55 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+29-11-25 17:42:04 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:42:04 - copyMatrixToImage END
+29-11-25 17:42:06 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:42:06 - copyMatrixToImage END
+29-11-25 17:42:08 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:42:08 - copyMatrixToImage END
+29-11-25 17:42:15 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:42:15 - copyMatrixToImage END
+29-11-25 17:42:17 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:42:17 - copyMatrixToImage END
+29-11-25 17:42:28 - MenuItem8Click: restoring original image
+29-11-25 17:42:28 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:42:28 - copyMatrixToImage END
+29-11-25 17:42:28 - MenuItem8Click: copyMatrixToImage done BMAP.Width=1920 BMAP.Height=1200
+29-11-25 17:42:37 - MenuItem4Click: generating histogram
+29-11-25 17:42:43 - MenuItem6Click: calling mediumRangeGrayScale
+29-11-25 17:42:43 - mediumRangeGrayScale START: imageHeight=1200 imageWidth=1920 Length(matrix)=1920
+29-11-25 17:42:43 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:42:43 - copyMatrixToImage END
+29-11-25 17:42:43 - MenuItem6Click: mediumRangeGrayScale returned
+29-11-25 17:42:51 - PreviewContrast START: IMG_WIDTH=1920 IMG_HEIGHT=1200 ComboBox2=0 TrackBar3=10 Edit2=2
+29-11-25 17:42:51 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:42:51 - copyMatrixToImage END
+29-11-25 17:42:51 - PreviewContrast END
+29-11-25 17:42:55 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:42:55 - copyMatrixToImage END
+29-11-25 17:43:18 - PreviewContrast START: IMG_WIDTH=1920 IMG_HEIGHT=1200 ComboBox2=1 TrackBar3=40 Edit2=
+29-11-25 17:43:18 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:43:18 - copyMatrixToImage END
+29-11-25 17:43:18 - PreviewContrast END
+29-11-25 17:43:25 - PreviewContrast START: IMG_WIDTH=1920 IMG_HEIGHT=1200 ComboBox2=2 TrackBar3=166 Edit2=
+29-11-25 17:43:25 - copyMatrixToImage START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200
+29-11-25 17:43:25 - copyMatrixToImage END
+29-11-25 17:43:25 - PreviewContrast END
+29-11-25 17:43:53 - MenuItem2Click: loading image: /home/darkseid/Descargas/wallpaperflare.com_wallpaper (4).bmp
+29-11-25 17:43:53 - MenuItem2Click: BMAP loaded Width=4509 Height=2396 PixelFormat=6
+29-11-25 17:43:54 - MenuItem2Click: matrices initialized IMG_Width=4509 IMG_Height=2396
+29-11-25 17:43:54 - copyImageToMatrix START: imageHeight=2396 imageWidth=4509 B.Width=4509 B.Height=2396 PixelFormat=6
+29-11-25 17:43:54 - copyImageToMatrix END
+29-11-25 17:43:54 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+29-11-25 17:43:54 - copyImageToMatrix START: imageHeight=2396 imageWidth=4509 B.Width=4509 B.Height=2396 PixelFormat=6
+29-11-25 17:43:54 - copyImageToMatrix END
+29-11-25 17:43:54 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+29-11-25 17:44:21 - MenuItem4Click: generating histogram
+29-11-25 17:45:00 - MenuItem2Click: loading image: /home/darkseid/Descargas/wallpaperflare.com_wallpaper.bmp
+29-11-25 17:45:00 - MenuItem2Click: BMAP loaded Width=1920 Height=1200 PixelFormat=6
+29-11-25 17:45:00 - MenuItem2Click: matrices initialized IMG_Width=1920 IMG_Height=1200
+29-11-25 17:45:00 - copyImageToMatrix START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200 PixelFormat=6
+29-11-25 17:45:00 - copyImageToMatrix END
+29-11-25 17:45:00 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+29-11-25 17:45:00 - copyImageToMatrix START: imageHeight=1200 imageWidth=1920 B.Width=1920 B.Height=1200 PixelFormat=6
+29-11-25 17:45:00 - copyImageToMatrix END
+29-11-25 17:45:00 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+29-11-25 17:45:33 - MenuItem4Click: generating histogram
