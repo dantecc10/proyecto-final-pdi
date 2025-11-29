@@ -1504,3 +1504,46 @@
 26-11-25 16:33:49 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
 26-11-25 16:33:49 - copyMatrixToImage END
 26-11-25 16:33:49 - PreviewContrast END
+29-11-25 17:36:02 - MenuItem2Click: loading image: /media/darkseid/DATA/Repos/digital-picture-processing/lazarus-coding/teams-samples/peppersBMP.bmp
+29-11-25 17:36:02 - MenuItem2Click: BMAP loaded Width=512 Height=512 PixelFormat=6
+29-11-25 17:36:02 - MenuItem2Click: matrices initialized IMG_Width=512 IMG_Height=512
+29-11-25 17:36:02 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+29-11-25 17:36:02 - copyImageToMatrix END
+29-11-25 17:36:02 - MenuItem2Click: copyImageToMatrix -> MATRIX done
+29-11-25 17:36:02 - copyImageToMatrix START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512 PixelFormat=6
+29-11-25 17:36:02 - copyImageToMatrix END
+29-11-25 17:36:02 - MenuItem2Click: copyImageToMatrix -> ORIGINAL_MATRIX done
+29-11-25 17:36:07 - MenuItem4Click: generating histogram
+29-11-25 17:36:12 - MenuItem6Click: calling mediumRangeGrayScale
+29-11-25 17:36:12 - mediumRangeGrayScale START: imageHeight=512 imageWidth=512 Length(matrix)=512
+29-11-25 17:36:12 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:36:12 - copyMatrixToImage END
+29-11-25 17:36:12 - MenuItem6Click: mediumRangeGrayScale returned
+29-11-25 17:36:16 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+29-11-25 17:36:16 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:36:16 - copyMatrixToImage END
+29-11-25 17:36:16 - PreviewContrast END
+29-11-25 17:36:16 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+29-11-25 17:36:16 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:36:16 - copyMatrixToImage END
+29-11-25 17:36:16 - PreviewContrast END
+29-11-25 17:36:18 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+29-11-25 17:36:18 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:36:18 - copyMatrixToImage END
+29-11-25 17:36:18 - PreviewContrast END
+29-11-25 17:36:19 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+29-11-25 17:36:19 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:36:19 - copyMatrixToImage END
+29-11-25 17:36:19 - PreviewContrast END
+29-11-25 17:36:20 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+29-11-25 17:36:20 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:36:20 - copyMatrixToImage END
+29-11-25 17:36:20 - PreviewContrast END
+29-11-25 17:36:21 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+29-11-25 17:36:21 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:36:21 - copyMatrixToImage END
+29-11-25 17:36:21 - PreviewContrast END
+29-11-25 17:36:21 - PreviewContrast START: IMG_WIDTH=512 IMG_HEIGHT=512 ComboBox2=0 TrackBar3=10 Edit2=2
+29-11-25 17:36:21 - copyMatrixToImage START: imageHeight=512 imageWidth=512 B.Width=512 B.Height=512
+29-11-25 17:36:21 - copyMatrixToImage END
+29-11-25 17:36:21 - PreviewContrast END
